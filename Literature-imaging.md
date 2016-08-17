@@ -8,7 +8,7 @@
 - Linux PDF readers are rubbish¹, and reading PDFs on mobile is a pain in the neck²
   - ¹ comparatively... obviously I'm hugely grateful to the developers who produce and improve such vital tools
     - corollary: pity Adobe choose to make a political point by keeping their applications on the platform feeling a good 5-10 years out of date, where they support us at all...
-    ... They never go full screen properly,  
+  - ... They never go full screen properly,  
     else they don't zoom nicely,  
     else they crash etc etc
 
