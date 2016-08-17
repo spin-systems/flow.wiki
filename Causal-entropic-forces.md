@@ -9,8 +9,13 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 
    { _[Tweeted](https://twitter.com/biochemistries/status/765991719443791872)_ }
 
-- "“Information thermodynamics” is an emerging field focused on info theory＋2nd thermodyn law…incl biochem adaptation"
-  - [Tweeted](https://twitter.com/biochemistries/status/765994164731469824)
+  ... as if by magic
+
+   > "“Information thermodynamics” is an emerging field focused on info theory＋2nd thermodyn law…incl biochem adaptation"
+
+  Prokopenko and Einav: "[Information thermodynamics of near-equilibrium computation](http://journals.aps.org/pre/abstract/10.1103/PhysRevE.91.062143)"
+  
+  { _[Tweeted](https://twitter.com/biochemistries/status/765994164731469824)_ }
 
 ---
 
@@ -22,7 +27,7 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 
 - Slides now available from my AGI 2014 keynote on the thermodynamics of artificial general intelligence. http://agi-conf.org/2014/schedule/ 
 
-- Featured in Complexity article on the most interesting new advances in #complexity research. http://onlinelibrary.wiley.com/doi/10.1002/cplx.21451/full …
+- Featured in Complexity article on the most interesting new advances in #complexity research. http://onlinelibrary.wiley.com/doi/10.1002/cplx.21451/full
 
 ---
 
@@ -41,3 +46,12 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 > “Perhaps the most important news of our day is that datasets — not algorithms — might be the key limiting factor to development of human-level artificial intelligence,” according to Alexander Wissner-Gross in a written response to the question posed by [Edge](https://www.edge.org/contributors/what-do-you-consider-the-most-interesting-recent-scientific-news-what-makes-it): _“What do you consider the most interesting recent scientific news?”_
 
 > At the dawn of the field of artificial intelligence, two of its founders famously predicted that solving the problem of machine vision [would only take a summer](http://projects.csail.mit.edu/films/aifilms/AIFilms.html). We now know that they were off by _half a century_. Wissner-Gross began to ponder the question of: _“What took the AI revolution so long?”_ By reviewing the timing of the most publicized AI advances over the past 30 years, he found evidence that suggests a provocative explanation: _perhaps many major AI breakthroughs have actually been constrained by the availability of high-quality training datasets, and not by algorithmic advances_.
+
+- "Featured in new DIS Magazine essay by architect Philippe Morel on ideology, computation, and architecture." - 
+  - archived [here](http://web.archive.org/web/20150206063327/http://dismagazine.com/dystopia/67173/exchanging-mystics-for-food/)
+
+> ![](http://web.archive.org/web/20150206063327im_/http://dismagazine.com/uploads/2014/10/Philippe-Morel-A.D.-Wissner-Gross-Diagram-e1414690912205.jpg)
+
+> Philippe Morel , A.D. Wissner-Gross Diagram. “Recent advances in high-frequency financial trading have made light propagation delays between geographically separated exchanges relevant. Here we (A.D. Wissner-Gross and C. E. Freer) show that there exist optimal locations from which to coordinate the statistical arbitrage of pairs of spacelike separated securities, and calculate a representative map of such locations on Earth. Furthermore, trading local securities along chains of such intermediate locations results in a novel econophysical effect, in which the relativistic propagation of tradable information is effectively slowed or stopped by arbitrage.)The map shows Optimal intermediate trading node locations (small circles) for all pairs of 52 major securities exchanges (large Circles)”.
+
+- "Cited in new theoretical analysis of the trade-off between cost, speed, and reliability when erasing a bit. http://arxiv.org/pdf/1410.1710.pdf ([via](https://twitter.com/alexwg/status/519821103968288768))
