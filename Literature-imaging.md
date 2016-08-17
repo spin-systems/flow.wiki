@@ -1,5 +1,5 @@
 - on this page: [Motivation](#motivation), [Response](#response)
-- see also: [`devnotes`](https://github.com/lmmx/devnotes/) : : [_PDF scraping (scientific literature)_](https://github.com/lmmx/devnotes/wiki/PDF-scraping-%28scientific-literature%29)
+- see also: [`devnotes`](https://github.com/lmmx/devnotes/) : : [_PDF imaging_](https://github.com/lmmx/devnotes/wiki/PDF-scraping-%28scientific-literature%29)
 
 ## Motivation
 
