@@ -4,7 +4,9 @@
     - ...What if this page were a redirect kept in sync through static analysis?
     - The actual page can be found below, as proof of principle until it's implemented:
       - [copermut `::` Unitary model of attention](https://github.com/lmmx/copermut/wiki/Unitary-model-of-attention)
-    - Note: implemented through [[webhooks]] (see [[optic flow]] notes)
+    - Note: implemented through [[webhooks]] (see [optics : : optic flow](https://github.com/spin-systems/optics/wiki/Optic-flow) notes)
+      - Here is an example of why it's important to specify outward links in text to retain knowledge of movement through the links
+        - While it would be OK to follow a bad link and create a local copy, it would likely mean you were duplicating prior work and losing its links
 
 ## Intra-repo
 
