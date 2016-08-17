@@ -1,11 +1,11 @@
-# Intra-repo
+## Intra-repo
 
 If `A` and `B` in same domain [i.e. repo/Wiki], simply written as
 
 `A:` See: [[B]]  
 `B:` Background: [[A]]
 
-# Same organisation/user
+## Same organisation/user
 
 If `A` is in `flow` but `B` is in `optics` (both under `spin-systems` organisation):
 
@@ -15,7 +15,7 @@ If `A` is in `flow` but `B` is in `optics` (both under `spin-systems` organisati
 - Note lack of visual verification (red link) because Wiki is split across repos now...
   - No longer a single body of thought?
 
-# Different org/user
+## Different org/user
 
 If `A` is in `spin-systems/flow` but `B` is in `queck/queck.github.io`:
 
