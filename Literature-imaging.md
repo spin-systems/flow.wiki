@@ -8,11 +8,11 @@
 - Linux PDF readers are rubbish¹, and reading PDFs on mobile is a pain in the neck²
   - ¹ comparatively... obviously I'm hugely grateful to the developers who produce and improve such vital tools
     - corollary: pity Adobe choose to make a political point by keeping their applications on the platform feeling a good 5-10 years out of date, where they support us at all...
-  - ² They never go full screen properly,  
+    ... They never go full screen properly,  
     else they don't zoom nicely,  
     else they crash etc etc
 
-  - mainly a problem of network latency, but associated to that is publishers' total indifference to researchers' use of mobile phones
+  - ² mainly a problem of network latency, but associated to that is publishers' total indifference to researchers' use of mobile phones
     - ...or perhaps this is solved with paid services at some point for some elite class of researchers who rarely find themselves far from a high quality connection.
     - with an essentially state of the art smartphone [albeit Android] and 4G connection this is still a problem, I'm sick of waiting for load screens, not to mention filling my phone up
       - and no, the cloud is not the solution to filling one's phone memory
