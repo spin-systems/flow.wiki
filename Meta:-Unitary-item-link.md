@@ -1,8 +1,8 @@
 ## Motivation
 
 - Relates to: _[[Unitary model of attention]]_
-    - ...What if this page were a redirect kept in sync through static analysis?  
-      The actual page can be found below, as proof of principle until it's implemented:  
+    - ...What if this page were a redirect kept in sync through static analysis?
+    - The actual page can be found below, as proof of principle until it's implemented:  
       [copermut `::` Unitary model of attention](https://github.com/lmmx/copermut/wiki/Unitary-model-of-attention)
 
 ## Intra-repo
