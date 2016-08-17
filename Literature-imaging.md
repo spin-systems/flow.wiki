@@ -23,4 +23,4 @@
   - once it's an image, the value of text becomes clearer
     - e.g. through non-standard text that can't be accessed through features like Google _On Tap_, equation annotation, etc.
       
-      NB PDFs themselves are poor housing for this information too, images only clarify the issue of access to the textual data we think we obtain when we "download a paper", and over which [by many academic accounts] publishers seize onto more tightly than they really are entitled to
+      NB PDFs themselves are poor housing for this information too, images only clarify the issue of access to the textual data we think we obtain when we "download a paper", and over which [by many academic accounts] publishers seize onto more tightly than they really ought be entitled to
