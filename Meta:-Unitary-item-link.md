@@ -2,6 +2,7 @@
 
 - Relates to:
   - [[Unitary model of attention]]
+    - What if this page were a redirect kept in sync through static analysis?
 
 ## Intra-repo
 
