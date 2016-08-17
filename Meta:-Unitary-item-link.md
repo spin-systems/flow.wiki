@@ -1,4 +1,4 @@
-If `A` and `B` in same domain, simply written as
+If `A` and `B` in same domain [i.e. repo/Wiki], simply written as
 
 `A:` See: [[B]]  
 `B:` Background: [[A]]
@@ -6,7 +6,12 @@ If `A` and `B` in same domain, simply written as
 If `A` is in `flow` but `B` is in `optics` (both under `spin-systems` organisation):
 
 `A:` See: [optics : : B](https://github.com/spin-systems/optics/wiki/B)  
-`B:` Background: [flow : : A](https://github.com/spin-systems/flow/wiki/B)
+`B:` Background: [flow : : A](https://github.com/spin-systems/flow/wiki/A)
 
 - Note lack of visual verification (red link) because Wiki is split across repos now...
   - No longer a single body of thought?
+
+If `A` is in `spin-systems/flow` but `B` is in `queck/queck.github.io`:
+
+`A:` See: [queck : : B](https://github.com/queck/queck.github.io/wiki/B)  
+`B:` Background: [spin-systems/flow : : A](https://github.com/spin-systems/flow/wiki/A)
