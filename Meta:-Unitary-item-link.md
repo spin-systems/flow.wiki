@@ -1,3 +1,8 @@
+## Motivation
+
+- Relates to:
+  - [[Unitary model of attention]]
+
 ## Intra-repo
 
 If `A` and `B` in same domain [i.e. repo/Wiki], simply written as
