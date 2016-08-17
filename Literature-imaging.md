@@ -10,7 +10,8 @@
   - ² mainly a problem of network latency, but associated to that is publishers' total indifference to researchers' use of mobile phones
     - ...or perhaps this is solved with paid services at some point for some elite class of researchers who rarely find themselves far from a high quality connection.
     - with an essentially state of the art smartphone [albeit Android] and 4G connection this is still a problem, I'm sick of waiting for load screens, not to mention filling my phone up
-      - (and no, the cloud is not the solution to filling one's phone up)
+      - and no, the cloud is not the solution to filling one's phone memory
+      - ...not least for the £ demand it assumes of students _et al._ to participate in literature consumption, i.e. one more informal differentiator between students based on their financial means rather than ability
 
 ## Response
 
