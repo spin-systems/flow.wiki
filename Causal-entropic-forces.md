@@ -81,3 +81,4 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 ---
 
 - [Using the outside world to save on brainpower](www.eurekalert.org/pub_releases/2016-08/cp-uto081116.php)
+- [Self-Knowledge Dim-Out: Stress Impairs Metacognitive Accuracy](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0132320)
