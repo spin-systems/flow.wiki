@@ -50,8 +50,12 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 - "Featured in new DIS Magazine essay by architect Philippe Morel on ideology, computation, and architecture." - 
   - archived [here](http://web.archive.org/web/20150206063327/http://dismagazine.com/dystopia/67173/exchanging-mystics-for-food/)
 
-> ![](http://web.archive.org/web/20150206063327im_/http://dismagazine.com/uploads/2014/10/Philippe-Morel-A.D.-Wissner-Gross-Diagram-e1414690912205.jpg)
-
 > Philippe Morel , A.D. Wissner-Gross Diagram. “Recent advances in high-frequency financial trading have made light propagation delays between geographically separated exchanges relevant. Here we (A.D. Wissner-Gross and C. E. Freer) show that there exist optimal locations from which to coordinate the statistical arbitrage of pairs of spacelike separated securities, and calculate a representative map of such locations on Earth. Furthermore, trading local securities along chains of such intermediate locations results in a novel econophysical effect, in which the relativistic propagation of tradable information is effectively slowed or stopped by arbitrage.)The map shows Optimal intermediate trading node locations (small circles) for all pairs of 52 major securities exchanges (large Circles)”.
 
 - "Cited in new theoretical analysis of the trade-off between cost, speed, and reliability when erasing a bit. http://arxiv.org/pdf/1410.1710.pdf ([via](https://twitter.com/alexwg/status/519821103968288768))
+
+- Slides now available from my AGI 2014 keynote on the thermodynamics of artificial general intelligence. http://agi-conf.org/2014/schedule/ 
+
+- An equation for intelligence. [Ted Talk](https://www.youtube.com/watch?v=PL0Xq0FFQZ4)
+
+- Networking faster than light. [Another Ted talk](https://www.youtube.com/watch?v=rRFGlWr_OiQ)
