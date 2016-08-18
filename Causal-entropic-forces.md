@@ -82,3 +82,7 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 
 - [Using the outside world to save on brainpower](www.eurekalert.org/pub_releases/2016-08/cp-uto081116.php)
 - [Self-Knowledge Dim-Out: Stress Impairs Metacognitive Accuracy](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0132320)
+
+- Last item: [Cellular tagging as a neural network mechanism for behavioural tagging](http://www.nature.com/ncomms/2016/160801/ncomms12319/full/ncomms12319.html)
+
+> Behavioural tagging is the transformation of a short-term memory, induced by a weak experience, into a long-term memory (LTM) due to the temporal association with a novel experience. The mechanism by which neuronal ensembles, each carrying a memory engram of one of the experiences, interact to achieve behavioural tagging is unknown. Here we show that retrieval of a LTM formed by behavioural tagging of a weak experience depends on the degree of overlap with the neuronal ensemble corresponding to a novel experience. The numbers of neurons activated by weak training in a novel object recognition (NOR) task and by a novel context exploration (NCE) task, denoted as overlapping neurons, increases in the hippocampal CA1 when behavioural tagging is successfully achieved. Optical silencing of an NCE-related ensemble suppresses NOR–LTM retrieval. Thus, a population of cells recruited by NOR is tagged and then preferentially incorporated into the memory trace for NCE to achieve behavioural tagging.
