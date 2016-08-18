@@ -77,3 +77,7 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 - An equation for intelligence. [Ted Talk](https://www.youtube.com/watch?v=PL0Xq0FFQZ4)
 
 - Networking faster than light. [Another Ted talk](https://www.youtube.com/watch?v=rRFGlWr_OiQ)
+
+---
+
+- [Using the outside world to save on brainpower](www.eurekalert.org/pub_releases/2016-08/cp-uto081116.php)
