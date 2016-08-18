@@ -1,6 +1,6 @@
 Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/Optic-flow)
 
-## Flood of papers 17th Aug
+## Initial contact
 
 - APS: 2013 [Focus: Model Suggests Link between Intelligence and Entropy](http://physics.aps.org/articles/v6/46)
 - A. D. Wissner-Gross and C. E. Freer (2013) [Causal Entropic Forces](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.110.168702)
@@ -13,11 +13,29 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 
    > "“Information thermodynamics” is an emerging field focused on info theory＋2nd thermodyn law…incl biochem adaptation"
 
-  Prokopenko and Einav: "[Information thermodynamics of near-equilibrium computation](http://journals.aps.org/pre/abstract/10.1103/PhysRevE.91.062143)"
+   - Prokopenko and Einav: "[Information thermodynamics of near-equilibrium computation](http://journals.aps.org/pre/abstract/10.1103/PhysRevE.91.062143)"
   
   { _[Tweeted](https://twitter.com/biochemistries/status/765994164731469824)_ }
 
+- [5 results for 'vision'](https://scholar.google.com/scholar?q=optics&btnG=&hl=en&as_sdt=2005&sciodt=0%2C5&cites=5400140983284313541&scipsc=1) in citing articles:
+
+  - [Automated search for new quantum experiments](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.090405) 
+  - [The anatomy of choice: dopamine and decision-making](http://rstb.royalsocietypublishing.org/content/369/1655/20130481.short) 
+   - [Self-organization in complex systems as decision making](http://www.worldscientific.com/doi/abs/10.1142/S0219525914500167) (2014) 
+    > The idea is advanced that self-organization in complex systems can be treated as decision making (as it is performed by humans) and, vice versa, decision making is nothing but a kind of self-organization in the decision maker nervous systems. A mathematical formulation is suggested based on the definition of probabilities of system states, whose particular cases characterize the probabilities of structures, patterns, scenarios, or prospects. In this general framework, it is shown that the mathematical structures of self-organization and of decision making are identical. This makes it clear how self-organization can be seen as an endogenous decision making process and, reciprocally, decision making occurs via an endogenous self-organization. The approach is illustrated by phase transitions in large statistical systems, crossovers in small statistical systems, evolutions and revolutions in social and biological systems, structural self-organization in dynamical systems, and by the probabilistic formulation of classical and behavioral decision theories. In all these cases, self-organization is described as the process of evaluating the probabilities of macroscopic states or prospects in the search for a state with the largest probability. The general way of deriving the probability measure for classical systems is the principle of minimal information, that is, the conditional entropy maximization under given constraints. Behavioral biases of decision makers can be characterized in the same way as analogous to quantum fluctuations in natural systems. 
+
+  - [The anatomy of choice: dopamine and decision-making](http://www.fil.ion.ucl.ac.uk/~karl/The%20anatomy%20of%20choice%20dopamine%20and%20decision-making.pdf) 
+  - [The anatomy of choice: active inference and agency](https://books.google.com/books?hl=en&lr=&id=uz_wCgAAQBAJ&oi=fnd&pg=PA9&dq=optics&ots=xv32NCf3UU&sig=ME2J6WVoWBSkYpldQfJOwtZWBZ8)
+
+- Fascinating articles
+
+  > In studying fundamental physical limits and properties of computational processes, one is faced with the challenges of interpreting primitive information-processing functions through well-defined information-theoretic as well as thermodynamic quantities. In particular, transfer entropy, characterizing the function of computational transmission and its predictability, is known to peak near critical regimes. We focus on a thermodynamic interpretation of transfer entropy aiming to explain the underlying critical behavior by associating information flows intrinsic to computational transmission with particular physical fluxes. Specifically, in isothermal systems near thermodynamic equilibrium, the gradient of the average transfer entropy is shown to be dynamically related to Fisher information and the curvature of system's entropy. This relationship explicitly connects the predictability, sensitivity, and uncertainty of computational processes intrinsic to complex systems and allows us to consider thermodynamic interpretations of several important extreme cases and trade-offs.
+
 ---
+
+## Flood of papers
+
+- 17th Aug
 
 #### Alex Wissner-Gross RTs (`@alexwg`) ‏:
 
