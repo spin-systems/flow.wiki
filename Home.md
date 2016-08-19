@@ -16,5 +16,6 @@ I took a dive into 'complexity' and 'chaos' in 2015, within the context of biolo
 
         > <sup>_(of an encoding or function)_ Having multiple domain elements correspond to one element of the range. The genetic code is degenerate because a single amino acid can be coded by one of several codons.</sup>
 
-- see also:
+## Credit
+
   - Theme being edited is [immaculate](https://cdn.ampproject.org/c/siawyoung.com/immaculate/), supporting AMP [Google Accelerated Mobile Pages], as I feel the reduction of time between links is not just a pedantic optimisation but highlights the value [or rather value(s) of whom/what] of latency on the edges of network functionality
