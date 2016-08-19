@@ -2,9 +2,13 @@ Welcome to the flow wiki!
 
 ## flow
 
-_Flow_ is something we develop an innate sense of. _“No man can cross the same river twice”_ (as Rich Hickey [points out](https://github.com/matthiasn/talk-transcripts/blob/master/Hickey_Rich/AreWeThereYet.md#user-content-slide-19); [via]() Heraclitus)
+_Flow_ is something we develop an innate sense of. As Rich Hickey [points out](https://github.com/matthiasn/talk-transcripts/blob/master/Hickey_Rich/AreWeThereYet.md#user-content-slide-19) (_via_ Heraclitus) :
 
-I took a dive into 'complexity' and 'chaos' in 2015, within the context of biological system dynamics (_"systems biology"_). Some of these explorations made it into a visual/textual record, but I've found it wasn't very well tagged.
+> _“No man can cross the same river twice”_
+
+Indeed, even when revisiting our own thoughts, notes have a particular angle, collected writing may often have unexplored avenues, and others in a conversation will return with updates, misunderstandings and reinterpretations. The unifier across such active, dynamic contacts _— {as I see it} —_ is 
+
+I took a dive into 'complexity' and 'chaos' in 2015, within the context of biological system dynamics (_"systems biology"_). Some of these explorations made it into a visual/textual record, but I've found it wasn't very well tagged. Systems biology is supposed to lean on a systems-oriented subdomain of mathematics, {Wiki:control theory} and specifically its application in {Wiki:electrical engineering} known as '{Wiki:control engineering}' (similar to {Wiki:chemical engineering}'s parallel, '{Wiki:process engineering}').
 
 [`spin.systems`](http://spin.systems) _<sub><sup>(and its [subprojects](https://github.com/spin-systems/) within this GitHub organisation)</sup></sub>_ are an attempt to be logical and structured as I go about working with greater complexity as a postgraduate.
 
