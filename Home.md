@@ -6,7 +6,7 @@ _Flow_ is something we develop an innate sense of. _“No man can cross the same
 
 I took a dive into 'complexity' and 'chaos' in 2015, within the context of biological system dynamics (_"systems biology"_). Some of these explorations made it into a visual/textual record, but I've found it wasn't very well tagged.
 
-[`spin.systems`](http://spin.systems) and its [subprojects](https://github.com/spin-systems/) within this GitHub organisation are an attempt to be logical and structured as I go about working with greater complexity as a postgraduate.
+[`spin.systems`](http://spin.systems) <sup><sub>(and its [subprojects](https://github.com/spin-systems/) within this GitHub organisation</sub></sup> are an attempt to be logical and structured as I go about working with greater complexity as a postgraduate.
 
 ## Organisation
 
