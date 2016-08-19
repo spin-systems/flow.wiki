@@ -10,7 +10,8 @@ I took a dive into 'complexity' and 'chaos' in 2015, within the context of biolo
 
 - It may seem excessive, but I find that thinking any less carefully is a recipe for disaster, or at least not a pleasant way to live.
 - Things don't have to be consolidated in the first instance, but coherence, _unité de plan_ ~~as much as of [Planck](https://en.wikipedia.org/wiki/Planck_units)~~
-  - I'm trying to avoid gnomic or cryptic notes, but I do find inspiration in meandering out into French, Japanese and [_increasingly hazy..._] Latin, as well as the occasional pun/elaborate extended metaphor, which can be productive means to a sensible set of abstractions, so be warned (:
+  - I'm trying to avoid gnomic or cryptic notes, but I do find inspiration in meandering out into French, Japanese and [_increasingly hazy..._] Latin, as well as the occasional pun/elaborate extended metaphor, which can be productive means to a sensible set of abstractions...
+    - so be warned (:
 
 ## Organisation
 
