@@ -7,7 +7,7 @@ Background: [optics : : Optic-flow](https://github.com/spin-systems/optics/wiki/
 
   > Stunning… has that feeling of 'could be an entire field unto itself'.  [72 citations to date](https://scholar.google.com/scholar?cites=5400140983284313541&as_sdt=2005&sciodt=0,5&hl=en)  
 
-   { _[Tweeted](https://twitter.com/biochemistries/status/765991719443791872)_ }
+   { _[`Tweeted`](https://twitter.com/biochemistries/status/765991719443791872)_ }
 
   ... as if by magic
 
